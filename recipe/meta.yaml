@@ -1,6 +1,5 @@
-{% set python_min = "3.11" %}
 {% set name = "Flask-Security" %}
-{% set version = "5.9.2" %}
+{% set version = "5.9.4" %}
 
 package:
   name: {{ name|lower }}
@@ -9,7 +8,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_').lower() }}-{{ version }}.tar.gz
-  sha256: 215b1f978c203c646cfa87667e4a193b63aaf51a18403c49eccc9ff1b1bfad8f
+  sha256: 0578cdf7cb0512c0af81e58f58bcc61ed9c555d27f46d772897554412f19e602
 
 build:
   noarch: python
